@@ -16,4 +16,4 @@ coverage/
 npm-debug.log*
 .DS_Store
 
-.env*
+config.bat
